@@ -4,6 +4,6 @@ require_relative "apiverve_incometaxcalculator/client"
 
 module APIVerve
   module Incometaxcalculator
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
