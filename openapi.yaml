@@ -6,7 +6,8 @@ info:
     gross income and filing status. It outputs total tax owed, effective and
     marginal rates, standard deductions, and net monthly income, can add Social
     Security and Medicare (FICA) for true take-home pay, and with state=NY adds
-    that state's income tax on the same income.
+    that state's income tax on the same income. Automated estimate; not tax
+    advice.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
