@@ -32,101 +32,29 @@ namespace APIVerve.API.IncomeTaxCalculator
 
     public partial class Data
     {
-        [JsonProperty("year")]
-        public long? Year { get; set; }
-
-        [JsonProperty("filing_status")]
-        public string FilingStatus { get; set; }
-
         [JsonProperty("income")]
         public long? Income { get; set; }
 
-        [JsonProperty("standardDeduction")]
-        public long? StandardDeduction { get; set; }
+        [JsonProperty("rate")]
+        public long? Rate { get; set; }
+
+        [JsonProperty("deduction")]
+        public long? Deduction { get; set; }
 
         [JsonProperty("taxableIncome")]
         public long? TaxableIncome { get; set; }
 
         [JsonProperty("totalTax")]
-        public double? TotalTax { get; set; }
-
-        [JsonProperty("effectiveRate")]
-        public string EffectiveRate { get; set; }
-
-        [JsonProperty("marginalRate")]
-        public string MarginalRate { get; set; }
+        public long? TotalTax { get; set; }
 
         [JsonProperty("incomeAfterTax")]
-        public double? IncomeAfterTax { get; set; }
+        public long? IncomeAfterTax { get; set; }
 
         [JsonProperty("monthlyTax")]
         public double? MonthlyTax { get; set; }
 
         [JsonProperty("monthlyIncome")]
-        public double? MonthlyIncome { get; set; }
-
-        [JsonProperty("brackets")]
-        public Bracket[] Brackets { get; set; }
-
-        [JsonProperty("fica")]
-        public Fica Fica { get; set; }
-
-        [JsonProperty("takeHomePay")]
-        public double? TakeHomePay { get; set; }
-
-        [JsonProperty("monthlyTakeHomePay")]
-        public double? MonthlyTakeHomePay { get; set; }
-
-        [JsonProperty("totalEffectiveRate")]
-        public string TotalEffectiveRate { get; set; }
-    }
-
-    public partial class Bracket
-    {
-        [JsonProperty("rate")]
-        public double? Rate { get; set; }
-
-        [JsonProperty("ratePercent")]
-        public string RatePercent { get; set; }
-
-        [JsonProperty("rangeMin")]
-        public long? RangeMin { get; set; }
-
-        [JsonProperty("rangeMax")]
-        public long? RangeMax { get; set; }
-
-        [JsonProperty("taxableAmount")]
-        public long? TaxableAmount { get; set; }
-
-        [JsonProperty("taxAmount")]
-        public double? TaxAmount { get; set; }
-    }
-
-    public partial class Fica
-    {
-        [JsonProperty("total")]
-        public double? Total { get; set; }
-
-        [JsonProperty("socialSecurityRate")]
-        public double? SocialSecurityRate { get; set; }
-
-        [JsonProperty("socialSecurityWageBase")]
-        public long? SocialSecurityWageBase { get; set; }
-
-        [JsonProperty("socialSecurityTax")]
-        public long? SocialSecurityTax { get; set; }
-
-        [JsonProperty("medicareRate")]
-        public double? MedicareRate { get; set; }
-
-        [JsonProperty("medicareTax")]
-        public double? MedicareTax { get; set; }
-
-        [JsonProperty("additionalMedicareThreshold")]
-        public long? AdditionalMedicareThreshold { get; set; }
-
-        [JsonProperty("additionalMedicareTax")]
-        public long? AdditionalMedicareTax { get; set; }
+        public long? MonthlyIncome { get; set; }
     }
 
     public partial class Premium
