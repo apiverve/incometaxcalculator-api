@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_incometaxcalculator: ^1.2.7
+  apiverve_incometaxcalculator: ^1.2.8
 ```
 
 Then run:
@@ -54,56 +54,14 @@ void main() async {
   "status": "ok",
   "error": null,
   "data": {
-    "year": 2025,
-    "filing_status": "single",
     "income": 85000,
-    "standardDeduction": 15000,
-    "taxableIncome": 70000,
-    "totalTax": 10313.88,
-    "effectiveRate": "12.13%",
-    "marginalRate": "22%",
-    "incomeAfterTax": 74686.12,
-    "monthlyTax": 859.49,
-    "monthlyIncome": 6223.84,
-    "brackets": [
-      {
-        "rate": 0.1,
-        "ratePercent": "10.0%",
-        "rangeMin": 0,
-        "rangeMax": 11925,
-        "taxableAmount": 11926,
-        "taxAmount": 1192.6
-      },
-      {
-        "rate": 0.12,
-        "ratePercent": "12.0%",
-        "rangeMin": 11926,
-        "rangeMax": 48475,
-        "taxableAmount": 36550,
-        "taxAmount": 4386
-      },
-      {
-        "rate": 0.22,
-        "ratePercent": "22.0%",
-        "rangeMin": 48476,
-        "rangeMax": 103350,
-        "taxableAmount": 21524,
-        "taxAmount": 4735.28
-      }
-    ],
-    "fica": {
-      "total": 6502.5,
-      "socialSecurityRate": 0.062,
-      "socialSecurityWageBase": 176100,
-      "socialSecurityTax": 5270,
-      "medicareRate": 0.0145,
-      "medicareTax": 1232.5,
-      "additionalMedicareThreshold": 200000,
-      "additionalMedicareTax": 0
-    },
-    "takeHomePay": 68183.62,
-    "monthlyTakeHomePay": 5681.97,
-    "totalEffectiveRate": "19.78%"
+    "rate": 22,
+    "deduction": 0,
+    "taxableIncome": 85000,
+    "totalTax": 18700,
+    "incomeAfterTax": 66300,
+    "monthlyTax": 1558.33,
+    "monthlyIncome": 5525
   }
 }
 ```
